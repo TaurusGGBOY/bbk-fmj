@@ -1,0 +1,77 @@
+# Required relative paths in the local game directory
+assets/chapter1/atlas.json
+assets/chapter1/audio/manifest.json
+assets/chapter1/native/app_icon.png
+assets/chapter2/atlas.json
+assets/chapter2/npc-atlas.json
+assets/chapter2/terrain-atlas.json
+assets/chapter3/atlas.json
+assets/chapter3/character-atlas.json
+assets/chapter3/licenses/ninja-adventure-CC0.txt
+assets/chapter45/atlas.json
+assets/chapter45/character-atlas.json
+assets/chapter67/atlas.json
+assets/fmj_title.png
+assets/fonts/NotoSansCJKsc-Regular.otf
+assets/fonts/NotoSerifCJKsc-Regular.otf
+assets/fonts/OFL-Sans.txt
+assets/fonts/OFL-Serif.txt
+assets/hd2d/anim/manifest.json
+assets/hd2d/fx/manifest.json
+assets/hd2d/textures/pbr/meadow_albedo.png
+assets/hd2d/textures/pbr/wild_albedo.png
+assets/hd2d/weapons/weapon_track.json
+assets/portraits/roster.json
+assets/voice/voice_manifest.json
+data/chapter1/tile_mapping.json
+data/chapter2/road_atlas.json
+data/chapter2/tile_mapping.json
+data/chapter3/tile_mapping.json
+data/chapter45/actor_mapping.json
+data/chapter45/road_atlas.json
+data/chapter45/tile_mapping.json
+data/chapter67/actor_mapping.json
+data/chapter67/tile_mapping.json
+data/game/classic.json
+data/legal/GODOT_COPYRIGHT.txt
+data/legal/GODOT_LICENSE.txt
+models/bestiary.glb
+models/cast.glb
+models/cavern.glb
+models/housewares.glb
+models/interior.glb
+models/quay.glb
+models/ridge.glb
+models/street.glb
+models/tableaux.glb
+models/training.glb
+models/water.glb
+view/fmj_battle_timing.gd
+view/fmj_battle_tracks.gd
+view/fmj_cast_offsets.gd
+view/fmj_enemy_shapes.gd
+view/fmj_prologue.gd
+view/fmj_quests.gd
+# Directory, suffix, minimum number of non-empty files (tab separated)
+assets	.png	2
+assets	.svg	1
+assets/calls	.ogg	699
+assets/chapter1/audio	.ogg	8
+assets/chapter1/audio	.wav	25
+assets/chapter1/native	.png	382
+assets/chapter2/inventory	.svg	22
+assets/chapter2/native	.png	242
+assets/chapter3/native	.png	58
+assets/chapter45/characters-native	.png	46
+assets/chapter45/native	.png	12
+assets/chapter67/native	.png	51
+assets/hd2d/anim	.png	69
+assets/hd2d/cutins	.png	3
+assets/hd2d/foliage	.png	4
+assets/hd2d/fx	.png	69
+assets/hd2d/sprites	.png	3
+assets/hd2d/textures/pbr	.png	24
+assets/hd2d/weapons	.png	4
+assets/portraits	.png	14
+assets/skills	.wav	18
+assets/voice	.ogg	682
